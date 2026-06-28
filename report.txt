@@ -1,0 +1,12 @@
+SMARTPHONE MARKET ANALYSIS REPORT
+========================================
+
+Average Price: 65500.0
+Highest Price: 95000
+Lowest Price: 40000
+Average Rating: 4.56
+Highest Sales: 15000
+
+Best Selling Smartphone: Apple iPhone 16
+Highest Rated Smartphone: Apple iPhone 16
+Best Value Smartphone: Motorola Edge 60
